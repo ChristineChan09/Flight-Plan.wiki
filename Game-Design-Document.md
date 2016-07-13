@@ -22,13 +22,15 @@ Welcome to the Flight-Plan wiki!
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+Flight Plan is a puzzle and strategy game. Players control a bird character and draw their own pathway for the bird to follow in order to get to the birdhouse. There will be obstacles, such as possible collision with other objects along the way.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+
+The controls are simple, requiring only one-finger touch. It's best to draw one continuous path to the exit. The bird can fall through any breaks and get stuck. After the player has drawn a path, a camera will follow the bird as it moves along that path towards the exit. Besides completing the main objective of the level, the goal will be to beat your previous time. There will also be a social aspect to the game, where players can challenge their friends on social media sites like Facebook or Twitter.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+
+The requirements of each level include the main bird character, the bird house, any obstacles (these vary by level), and the gameplay controls. The controls will be a pencil, eraser, reset button, and back button. The pencil is used to draw the path, while the eraser erases any sections that need to be redone. The reset button will be a trash can icon and it will reset the current level back to the beginning. The back button will be a back arrow and will take users back to the home screen of the game.
 
 [Back to top ^](#)
 
