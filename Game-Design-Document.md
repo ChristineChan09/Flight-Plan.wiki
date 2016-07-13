@@ -22,7 +22,7 @@ Welcome to the Flight-Plan wiki!
 ### Game Design
 
 #### Objective
-Flight Plan is a puzzle and strategy game. Players control a bird character and draw their own pathway for the bird to follow in order to get to the birdhouse. There will be obstacles, such as possible collision with other objects and characters along the way.
+Flight Plan is a puzzle and strategy game. Players control a bird character and draw their own pathway for the bird to follow in order to get to a birdhouse. There will be obstacles, such as possible collision with other objects and characters along the way.
 
 #### Gameplay Mechanics
 
@@ -70,7 +70,7 @@ By now, I should have a game that's at least playable. Any users testing the gam
 
 #### Week 3
 
-Start by making the design of the character(s) and the controls prettier and not just functional. Add different backgrounds for different levels and a home screen. Add music and sound effects. This would be a good time to add the camera functionality, so that players get to see the bird moving along the path they created. See how many more levels I can add. Get user feedback!
+Start by making the design of the character(s) and the controls prettier and not just functional. Add different backgrounds for different levels and a home screen. Add music and sound effects. This would be a good time to add the camera functionality. See how many more levels I can add. Get user feedback!
 
 #### Week 4
 
