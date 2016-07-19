@@ -22,15 +22,15 @@ Welcome to the Flight-Plan wiki!
 ### Game Design
 
 #### Objective
-Flight Plan is a puzzle and strategy game. Players control a bird character and draw their own pathway for the bird to follow in order to get to a bird nest. There will be obstacles, such as possible collision with other objects, other birds, possibly planes or both, along the way.
+Flight Plan is a puzzle and strategy game. Players control bird characters and draw their own pathway for the birds to follow to get back to their nests. There will be obstacles, such as possible collision with other objects, other birds, possibly planes or both, along the way.
 
 #### Gameplay Mechanics
 
-The controls are simple, requiring only one-finger touch. It's best to draw one continuous path to the exit. The bird can fall through any gaps in the line and get stuck. After the player has drawn a path, a camera will follow the bird as it moves along that path towards the exit. Players can challenge their friends on social media sites like Facebook or Twitter. Also, players can show their friends the game and ask for help beating a level. 
+The controls are simple, requiring only one-finger touch. It's best to draw one continuous path to the exit. The birds can fall through any gaps in the line and get stuck. After the player has drawn a path, a camera follows the birds as it moves along that path towards the exit. Players can challenge their friends on social media sites like Facebook or Twitter. Also, players can show their friends the game and ask for help beating a level. 
 
 #### Level Design
 
-The requirements of each level include the main bird character, the bird nest, any obstacles (these vary by level), and the gameplay controls. The controls will be a pencil, reset button, back button, and next button. The pencil is used to draw the path. The reset button will be a trash can icon and it will reset the current level back to the beginning. The back button will be a back arrow and will take players back to the home screen of the game. The next button will be a forward arrow and will take players to the next level. Players will be allowed to skip the current level and go on to the next one.
+The requirements of each level include the bird characters, the bird nest, any obstacles (these vary by level), and the gameplay controls. The controls will be a pencil, reset button, back button, and next button. The pencil is used to draw the path. The reset button will be a trash can icon and it will reset the current level back to the beginning. The back button will be a back arrow and will take players back to the home screen of the game. The next button will be a forward arrow and will take players to the next level. Players can skip the current level and go on to the next one.
 
 [Back to top ^](#)
 
@@ -40,7 +40,7 @@ The requirements of each level include the main bird character, the bird nest, a
 
 #### Scenes
 
-There will be a home screen. There will be a game screen, which will have at least one level. The number of levels is yet to be determined. I'm considering making two modes. The easy mode will be for players looking for  a relaxing distraction. Then the other mode is timed, and this is for those players looking for a challenge.
+There will be a home screen. There will be a game screen, which will have at least one level. It looks like the game will have four levels, one for each of the four birds. I'm considering making two modes. The easy mode will be for players looking for  a relaxing distraction. Then the other mode is timed, and this is for those players looking for a challenge.
 
 #### Controls/Input
 
@@ -58,15 +58,16 @@ The movement of the game is controlled with one finger. Players can draw lines o
 
 ### MVP Milestones
 
-By the end of the first week, the game should be fully responsive. Players should be able to draw a path and see the bird following it. By Week 2, add the rest of the controls to the game. Make these controls visible as soon as the level loads or have them show up once the player touches the screen. By Week 3, there should be at least two levels. Add the ability to have the camera follow the bird as it moves toward the bird nest. Make the game pretty and not just functional. By Week 4, get feedback from testers to see what they like and dislike about the game currently. Make adjustments accordingly. By Week 5, the game should be ready for the App Store. There will always be improvements that can be made, but this is the minimum viable product that can be shown. 
+By the end of the first week, the game should be fully responsive. Players should be able to draw a path and see the bird following it. I did not meet the goals for Week 1. Hopefully by the end of Week 2, I will have the MVP of the game. Also, only make the control buttons visible when the game starts. By Week 3, there should be at least two levels. Add the ability to have the camera follow the bird as it moves toward the bird nest. Make the game pretty and not just functional. By Week 4, get feedback from testers to see what they like and dislike about the game currently. Make adjustments accordingly. By Week 5, the game should be ready for the App Store. There will always be improvements that can be made, but this is the minimum viable product that can be shown. 
 
 #### Week 1
 
 Add the necessary components, such as the bird character and the bird nest. Write the code to move the bird sprite. Make the game respond to the player's touch. Draw a path and make sure that the bird follows it. Get user feedback!
+I did not meet my original goals fro Week 1. I'm trying to accomplish these goals during the second week. 
 
 #### Week 2
 
-By now, I should have a game that's at least playable. Any users testing the game should be able to figure out what the goal of the game is and what the controls are within a minute of starting up the game. It does not matter how ugly and unpolished the game looks right now. There doesn't even need to be any backgrounds yet. Get user feedback!
+By the end of the week, I should have a game that's at least playable. Any users testing the game should be able to figure out what the goal of the game is and what the controls are within a minute of starting up the game. It does not matter how ugly and unpolished the game looks right now. There doesn't even need to be any backgrounds yet. Get user feedback!
 
 #### Week 3
 
