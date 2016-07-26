@@ -40,11 +40,11 @@ The requirements of each level include the bird characters, the bird nest, any o
 
 #### Scenes
 
-There will be a home screen. There will be a game screen, which will have at least one level. It looks like the game will have four levels, one for each of the four birds. I'm considering making two modes. The easy mode will be for players looking for  a relaxing distraction. Then the other mode is timed, and this is for those players looking for a challenge.
+There will be a home screen. There will be a game screen, which will have at least one level. I've decided to have four levels and a bonus level, which will be a variation of an infinite scroller. I'm considering making two modes. The easy mode will be for players looking for  a relaxing distraction. Then the other mode is timed, and this is for those players looking for a challenge.
 
 #### Controls/Input
 
-The movement of the game is controlled with one finger. Players can draw lines or choose to reset the game entirely. There will also be back and forward arrows. The back arrow will take users back to the home screen at the beginning of the game. The reset button will restart the current level. Players can use the forward arrow to either skip to the next level or simply to move forward after completing a level. 
+The movement of the game is controlled with one finger. Players will draw their own paths for the birds to follow. There will also be back and forward arrows, which are hidden until the player reaches the goal-the bird nest. In the first level, the back arrow will take users back to the home screen at the beginning of the game. For all other levels, the back arrow will go back one level. The forward arrow will take users to the next level. 
 
 #### Classes/SKS
 * Classes
@@ -63,15 +63,16 @@ By the end of the first week, the game should be fully responsive. Players shoul
 #### Week 1
 
 Add the necessary components, such as the bird character and the bird nest. Write the code to move the bird sprite. Make the game respond to the player's touch. Draw a path and make sure that the bird follows it. Get user feedback!
-I did not meet my original goals fro Week 1. I'm trying to accomplish these goals during the second week. 
+I did not meet my original goals for Week 1. I'm trying to accomplish these goals during the second week. 
 
 #### Week 2
 
-By the end of the week, I should have a game that's at least playable. Any users testing the game should be able to figure out what the goal of the game is and what the controls are within a minute of starting up the game. It does not matter how ugly and unpolished the game looks right now. There doesn't even need to be any backgrounds yet. Get user feedback!
+Minimum viable product achieved!! The game detects the users' touch and creates a square. Swiping across the screen then creates lines made of squares. The bird character(s) follow the path created. Made Level 1 more challenging by hiding restart buttons among the clouds; restart buttons now a different color following user feedback. Added a pencil icon as visual tutorial because users said they weren't sure what to do.
 
 #### Week 3
 
-Start by making the design of the character(s) and the controls prettier and not just functional. Add different backgrounds for different levels and a home screen. Add music and sound effects. This would be a good time to add the camera functionality. See how many more levels I can add. Get user feedback!
+Level 1 and 2 now complete. Added MainScene.sks with button link to the first level. I also have an app icon now instead of a white grid. Level 3 and 4 now functional. By the end of Tuesday, I want the lines drawn to be smooth. Right now, the lines are abrupt, which is jarring. This looks unprofessional. 
+I want to make the Level 3 enemies move in a circle for a greater challenge. Originally, I wanted 2 birds and 2 nests. But that might be too hard. I could delete the extra nest or make it some kind of prize or token. For Level 4, I want to make the planes shoot bullets and if they hit the bird, he dies and the game restarts. By weeks end, I would like to at least have started my bonus level, with the parallax background. 
 
 #### Week 4
 
