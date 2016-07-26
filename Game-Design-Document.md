@@ -44,7 +44,7 @@ There will be a home screen. There will be a game screen, which will have at lea
 
 #### Controls/Input
 
-The movement of the game is controlled with one finger. Players will draw their own paths for the birds to follow. There will also be back and forward arrows, which are hidden until the player reaches the goal-the bird nest. In the first level, the back arrow will take users back to the home screen at the beginning of the game. For all other levels, the back arrow will go back one level. The forward arrow will take users to the next level. 
+The movement of the game is controlled with one finger. Players will draw their own paths for the birds to follow. There will also be back and forward arrows, which are hidden until the player reaches the goal-the bird nest. In the first level, the back arrow will take players back to the home screen at the beginning of the game. For all other levels, the back arrow will go back one level. The forward arrow will take players to the next level. 
 
 #### Classes/SKS
 * Classes
@@ -58,7 +58,7 @@ The movement of the game is controlled with one finger. Players will draw their 
 
 ### MVP Milestones
 
-By the end of the first week, the game should be fully responsive. Players should be able to draw a path and see the bird following it. I did not meet the goals for Week 1. Hopefully by the end of Week 2, I will have the MVP of the game. Also, only make the control buttons visible when the game starts. By Week 3, there should be at least two levels. Add the ability to have the camera follow the bird as it moves toward the bird nest. Make the game pretty and not just functional. By Week 4, get feedback from testers to see what they like and dislike about the game currently. Make adjustments accordingly. By Week 5, the game should be ready for the App Store. There will always be improvements that can be made, but this is the minimum viable product that can be shown. 
+By the end of the first week, the game should be fully responsive. Players should be able to draw a path and see the bird following it. I did not meet the original goals for Week 1. But by Week 2, the MVP was achieved! The back and forward arrows become visible when the goal is reached. The camera follows the bird as it moves along the path the player drew. By Week 3, there are two fully functional levels and two minimally functional levels. Make the controls smoother. The current lines are jerky and not smooth. Make the game pretty and not just functional. By Week 4, get feedback from testers to see what they like and dislike about the game currently. Make adjustments accordingly. By Week 5, the game should be ready for the App Store. There will always be improvements that can be made, but this is the minimum viable product that can be shown. 
 
 #### Week 1
 
@@ -67,7 +67,7 @@ I did not meet my original goals for Week 1. I'm trying to accomplish these goal
 
 #### Week 2
 
-Minimum viable product achieved!! The game detects the users' touch and creates a square. Swiping across the screen then creates lines made of squares. The bird character(s) follow the path created. Made Level 1 more challenging by hiding restart buttons among the clouds; restart buttons now a different color following user feedback. Added a pencil icon as visual tutorial because users said they weren't sure what to do.
+Minimum viable product achieved!! The game detects the player' touch and creates a square. Swiping across the screen then creates lines made of squares. The bird character(s) follow the path created. Made Level 1 more challenging by hiding restart buttons among the clouds; restart buttons now a different color following user feedback. Added a pencil icon as visual tutorial because users said they weren't sure what to do.
 
 #### Week 3
 
